@@ -7,11 +7,11 @@ Cando has additional dependencies (netcdf) on top of those that Clasp has.
 
 On Debian you can pull the dependencies using:
 
-apt-get install -y libnetcdf-dev
+```apt-get install -y libnetcdf-dev```
 
 ## macOS
 
 On macOS I use [homebrew](https://brew.sh/)
 
-brew install netcdf
+```brew install netcdf```
 
