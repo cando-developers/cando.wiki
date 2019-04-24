@@ -9,6 +9,9 @@ On Debian you can pull the dependencies using:
 
 ```apt-get install -y libnetcdf-dev```
 
+```apt-get install libboost-graph-dev```
+
+
 ## macOS
 
 On macOS I use [homebrew](https://brew.sh/)
