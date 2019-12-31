@@ -32,9 +32,9 @@ This ensures that the classes defined in the header file are known to the garbag
 # Add any functions that you want to expose by adding things like this to the .cc file.
 
 ```
-    CL_DEFUN
-    core::T_sp chem__find_maximum_clique_search(Dimacs_sp dimacsGraph, int numThreads, int numJobs) {
-...
+CL_DEFUN
+core::T_sp chem__find_maximum_clique_search(Dimacs_sp dimacsGraph, int numThreads, int numJobs) {
+   ...
 }
 ```
 
