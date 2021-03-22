@@ -17,7 +17,7 @@ On Debian you can pull the dependencies using:
 ```apt-get install -y python3-six python3-jinja2 python3-attr python3-requests```
 
 ## macOS
-Xcode and Command Line Tools are required
+Xcode and Command Line Tools are required.
 It is easiest to use [homebrew](https://brew.sh/) for remaining dependencies:
 
 ```brew install gtime python3 zeromq boost llvm@9 node netcdf```
