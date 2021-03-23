@@ -1,11 +1,3 @@
-# Chemdraw file format for CANDO
+# Welcome to the CANDO Wiki
 
-Use chemdraw XML file format.
-
-The following Chemdraw bond types are used to label atoms, residues and molecules with properties.
-
-| Chemdraw bonds | Properties|
-|-----|-----|
-| dative-cdbond | Atom properties |
-| hollow-wedge | Residue properties |
-| wavy | Molecule properties |
+If you are actively using CANDO, the Wiki pages to the right may be of help.
