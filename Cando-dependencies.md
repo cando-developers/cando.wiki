@@ -1,7 +1,7 @@
 
-# Cando dependencies
+# CANDO dependencies
 
-Cando has additional dependencies (netcdf) on top of those that Clasp has.
+CANDO has additional dependencies (netcdf) on top of those that Clasp has.
 
 ## Linux
 
