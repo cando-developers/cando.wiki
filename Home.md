@@ -1,4 +1,4 @@
-# Loading Chemdraw files
+# Chemdraw file format for CANDO
 
 Use chemdraw XML file format.
 
